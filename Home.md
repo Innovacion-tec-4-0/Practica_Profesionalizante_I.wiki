@@ -15,4 +15,4 @@
 
 - Trejo, Gastón |@ranitadelamatrix
 
--Urcola, Ma. Victoria  - victoriaurcola@gmail.com | @MariaVictoria
+- Urcola, Ma. Victoria  - victoriaurcola@gmail.com | @MariaVictoria
