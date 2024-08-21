@@ -4,7 +4,7 @@
 Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en equipo, potenciando nuestras capacidades individuales en aras de la creación exitosa de nuestra propuesta. Además, como innovadores en etapa de formación, nuestro objetivo es .........
 
 
-* Aquí documentáremos todo lo relativo al proceso de actualización de dicho Proyecto.
+* Aquí documentaremos todo lo relativo al proceso de actualización de dicho Proyecto.
 
 ## Ceremonias de Scrum:
 
