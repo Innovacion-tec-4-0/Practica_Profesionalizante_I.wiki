@@ -4,7 +4,6 @@
 ---------------------------------------------------
 
 ### Se deja adjunto el documento correspondiente a los requisitos de las especificaciones de software IEEE830 en el siguiente enlace: 
-https://docs.google.com/document/d/1luVW5NLQFYBRsCC_f1zKoKO-zARoYIERFA6Xb7aULi0/edit?usp=sharing
 
 
 ---------------------------------------------------
