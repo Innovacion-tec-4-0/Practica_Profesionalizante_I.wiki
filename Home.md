@@ -1,4 +1,4 @@
-## Welcome to the Practcica_Profesionalizante_I wiki!
+## Welcome to the Practica_Profesionalizante_I wiki!
 
 # Tecnicatura Superior en Innovación con Tecnologías 4.0 - ISPC (Cohorte 2023)
 
