@@ -30,7 +30,7 @@ Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en 
 ---------------------------------------------------
 ## Scrum Planning:
 
-   ### Spring Backlog:
+   ### Sprint Backlog:
 Expectativas del sprint: Reunir el equipo completo, retomar el proyecto de sensorización de Museos y documentar el proceso según lo pedido en Sprint 0 del aula virtual.
 * Configuración de Github
 * Definir continuidad de proyecto 
@@ -43,19 +43,29 @@ Expectativas del sprint: Reunir el equipo completo, retomar el proyecto de senso
 Duración estimada de las dailies: 20-45 minutos
 ************************************
 
-### Daily Scrum _19/04/2024_
-- Nos reunimos vía discord para comentar en el grupo de desarrollo la asignación de tareas, continuidad de proyectos e integrar nuevos integrantes al equipo de desarrolladores.
+### Daily Scrum _13/08/2024_
+- Nos reunimos vía meet para darle la bienvenida a nuestra nueva colega Romina, nos ponemos al tanto del proyecto y establecemos fecha para la próxima daily donde definiremos las tareas. 
+
 --------------------------------------------------
-## Registro de scrum dailies: 
-Duración estimada de las dailies: 20-45 minutos
-************************************
 
-### Daily Scrum _19/04/2024_
-- Nos reunimos vía discord para comentar en el grupo de desarrollo la asignación de tareas, continuidad de proyectos e integrar nuevos integrantes al equipo de desarrolladores.
+### Daily Scrum _14/08/2024_
+- Nos reunimos vía meet para plantear inquietudes y nuestras habilidades para definir las tareas. Se establece la metodología de trabajo.
+Se plantean las herramientas posibles de uso.
 
+--------------------------------------------------
 
+### Daily Scrum _15/08/2024_
+- Nos reunimos vía meet  Se crea una carpeta drive compartida para la recolección de contenido teórico, se crea un tablero de trabajo en trello, y creamos un nuevo repositorio en github para trabajar. 
+Se dejan en las issues divididas las tareas. 
+
+--------------------------------------------------
+
+### Daily Scrum _19/08/2024_
+- Nos reunimos vía whatsapp para conocer el progreso, dudas y conversamos sobre las tareas. 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
+
+
 
 [![Logo del Equipo](https://github.com/Innovacion-tec-4-0/src/blob/main/pentadevs_logo.png)](URL_DEL_SITIO_WEB_DEL_EQUIPO)
 
