@@ -7,7 +7,7 @@
 
 #### Integrantes (Nombre y apellido, Email, Usuario de GitHub):
 
-- Ferreyra, Santiago Nicolás |@Ferreyra-Santiago
+- Ferreyra, Santiago Nicolás Santiagoferreyra987@gmail.com|@Ferreyra-Santiago
 
 - Martins, César Lucas |@CesarLucasMartins
 
