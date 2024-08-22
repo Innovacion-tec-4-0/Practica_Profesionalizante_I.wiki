@@ -13,6 +13,6 @@
 
 - Peña, Romina rominabpena@gmail.com|@Roryx1
 
-- Trejo, Gastón |@ranitadelamatrix
+- Trejo, Gastón |@ranitadelamatrix | elfeto17@gmail.com
 
 - Urcola, Ma. Victoria  - victoriaurcola@gmail.com | @MariaVictoria
