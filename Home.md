@@ -11,7 +11,7 @@
 
 - Martins, César Lucas |@CesarLucasMartins
 
-- Peña, Romina |@Roryx1
+- Peña, Romina rominabpena@gmail.com|@Roryx1
 
 - Trejo, Gastón |@ranitadelamatrix
 
