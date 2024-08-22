@@ -35,3 +35,9 @@ Sensores de movimiento (PIR)
 
 Los sensores de movimiento PIR (Passive Infrared) detectan la presencia de personas o animales basándose en los cambios en los niveles de radiación infrarroja. Son ampliamente utilizados en sistemas de seguridad, automatización del hogar y control de iluminación. Estos sensores son económicos, de bajo consumo y fáciles de implementar, ya que proporcionan una señal digital al ESP32 cuando se detecta movimiento.
 
+actuadores
+
+usaremos led para monitorizar la tension de luminicidad a modo de prueba
+
+usaremos rele para contral en que momento se accionaran los dispositivos
+
