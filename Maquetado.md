@@ -24,4 +24,4 @@ Visualización de Proyectos: Ayuda a los profesionales a mostrar a sus clientes 
 Planificación de Renovaciones: Permite a los usuarios visualizar cambios en un espacio existente antes de realizar la obra.
 
 https://github.com/Innovacion-tec-4-0/src/blob/main/plano%20museo.jpeg 
-[!(https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20frente.jpeg)]
+[![museo](https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20frente.jpeg)]
