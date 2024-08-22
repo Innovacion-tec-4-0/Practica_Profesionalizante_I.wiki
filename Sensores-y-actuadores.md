@@ -1,4 +1,4 @@
-agrego el link del documento para poder visualizar: https://docs.google.com/document/d/1SYODT8eZCptLI9aFFdpsb44glh1ijroVx0uAlN6jEW8/edit?usp=drive_link
+link del documento para poder visualizar: https://docs.google.com/document/d/1SYODT8eZCptLI9aFFdpsb44glh1ijroVx0uAlN6jEW8/edit?usp=drive_link
 
 Dejo asentado
 
@@ -14,12 +14,13 @@ Dejo asentado
 * Sensores de movimiento (PIR)
 
 
-
 Los sensores de temperatura y humedad son fundamentales para monitorear las condiciones ambientales. Dos de los más utilizados en proyectos IoT son el DHT22 y el BME280.
 
-### DHT22: Este sensor es conocido por su simplicidad y precisión. Mide la temperatura en un rango de -40 a 80°C con una precisión de ±0.5°C y la humedad en un rango de 0 a 100% con una precisión de ±2-5%. Es fácil de usar y se comunica con el microcontrolador a través de un protocolo de comunicación digital.
+### DHT22: 
+Este sensor es conocido por su simplicidad y precisión. Mide la temperatura en un rango de -40 a 80°C con una precisión de ±0.5°C y la humedad en un rango de 0 a 100% con una precisión de ±2-5%. Es fácil de usar y se comunica con el microcontrolador a través de un protocolo de comunicación digital.
 
-### BME280: Este sensor ofrece mediciones de alta precisión para temperatura, humedad y presión barométrica. La temperatura se mide en un rango de -40 a 85°C con una precisión de ±1°C, la humedad en un rango de 0 a 100% con una precisión de ±3%, y la presión en un rango de 300 a 1100 hPa con una precisión de ±1 hPa. Su versatilidad y precisión lo hacen ideal para aplicaciones avanzadas.
+### BME280: 
+Este sensor ofrece mediciones de alta precisión para temperatura, humedad y presión barométrica. La temperatura se mide en un rango de -40 a 85°C con una precisión de ±1°C, la humedad en un rango de 0 a 100% con una precisión de ±3%, y la presión en un rango de 300 a 1100 hPa con una precisión de ±1 hPa. Su versatilidad y precisión lo hacen ideal para aplicaciones avanzadas.
 
 ### Sensores de calidad del aire (MQ-135)
 
