@@ -1,4 +1,4 @@
-Distintas opciones de maquetado para 3D 
+## Distintas opciones de maquetado para 3D 
 1. SketchUp Free
 Por qué usarlo:
 Permite crear planos detallados en 3D.
@@ -24,5 +24,4 @@ Visualización de Proyectos: Ayuda a los profesionales a mostrar a sus clientes 
 Planificación de Renovaciones: Permite a los usuarios visualizar cambios en un espacio existente antes de realizar la obra.
 
 
-
-https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20frente.jpeg
+ [(https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20frente.jpeg)]
