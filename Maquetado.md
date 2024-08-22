@@ -25,4 +25,4 @@ Planificación de Renovaciones: Permite a los usuarios visualizar cambios en un 
 
 
  
-[![Logo del Equipo](https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20frente.jpeg)](URL_DEL_SITIO_WEB_DEL_EQUIPO)
+[![museo](https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20frente.jpeg)]
