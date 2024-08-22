@@ -1,5 +1,6 @@
 ## WIKI Proyecto de Práctica Profesionalizante I !
-# Tecnicatura Superior en Innovación con Tecnologías 4.0 - ISPC (Cohorte 2023)
+
+#### Tecnicatura Superior en Innovación con Tecnologías 4.0 - ISPC (Cohorte 2023)
 
 
 # Proyecto : Sistema de monitoreo y seguridad de Museos
