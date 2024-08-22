@@ -65,4 +65,17 @@ Se dejan en las issues divididas las tareas.
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
+### Daily Scrum _20/08/2024_
+- Nos reunimos vía whatsapp para cerrar las tareas asignadas hasta el momento. 
 
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+### Daily Scrum _21/08/2024_
+- Nos reunimos vía meet para realizar la actualización de tareas, realizamos un resumen del proyecto. 
+
+----------------------------------------------------------------------------------------------------------------------------------------------
+
+### Daily Scrum _22/08/2024_
+- Nos reunimos vía meet para realizar el cierre de tareas previstas hasta el 22/08 y nos organizamos para editar el documento entregable para el Sprint 1.
+
+----------------------------------------------------------------------------------------------------------------------------------------------
