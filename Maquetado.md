@@ -23,6 +23,5 @@ Diseño de Viviendas: Ideal para crear diseños completos de casas, desde el pla
 Visualización de Proyectos: Ayuda a los profesionales a mostrar a sus clientes una vista realista de cómo se verá el proyecto una vez terminado.
 Planificación de Renovaciones: Permite a los usuarios visualizar cambios en un espacio existente antes de realizar la obra.
 
-
- 
-[![museo](https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20frente.jpeg)]
+https://github.com/Innovacion-tec-4-0/src/blob/main/plano%20museo.jpeg 
+[!(https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20frente.jpeg)]
