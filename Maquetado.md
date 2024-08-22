@@ -27,3 +27,4 @@ Planificación de Renovaciones: Permite a los usuarios visualizar cambios en un 
 
 [![plano](https://github.com/Innovacion-tec-4-0/src/blob/main/plano%20museo.jpeg)]
 [![museo](https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20frente.jpeg)]
+[![museo](https://github.com/Innovacion-tec-4-0/src/blob/main/museo%20imagen%20superior.jpeg)]
