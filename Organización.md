@@ -1,7 +1,8 @@
 # Práctica Profesionalizante I 2024
 ## Equipo: PentaDevs
 
-Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en equipo, potenciando nuestras capacidades individuales en aras de la creación exitosa de nuestra propuesta. Además, como innovadores en etapa de formación, nuestro objetivo es **desarrollar habilidades críticas en la aplicación de tecnologías emergentes, fomentar la creatividad y la resolución de problemas, y promover una mentalidad ágil y colaborativa que nos permita adaptarnos rápidamente a los desafíos del entorno tecnológico actual.** Nos comprometemos a aprender de manera continua y a integrar nuevas ideas y metodologías para crear soluciones efectivas y sostenibles que puedan aportar valor a la preservación del patrimonio cultural y al ámbito tecnológico en general.
+  Como equipo, aspiramos a adquirir un profundo entendimiento sobre el trabajo en equipo, potenciando nuestras capacidades individuales en aras de la creación exitosa de nuestra propuesta. Además, como innovadores en etapa de formación, nuestro objetivo es aplicar innovación con Tecnologías 4.0 en nuestro proyecto, integrando el Internet de las Cosas (IoT), la computación en la nube, el análisis de datos y la inteligencia artificial para desarrollar soluciones avanzadas y automatizadas.
+  Estas tecnologías nos permitirán mejorar la eficiencia en la conservación de obras de arte en museos, garantizando condiciones óptimas para su preservación y contribuyendo a la protección del patrimonio cultural con un enfoque moderno y sostenible.
 
 * Aquí documentaremos todo lo relativo al proceso de actualización de dicho Proyecto.
 
