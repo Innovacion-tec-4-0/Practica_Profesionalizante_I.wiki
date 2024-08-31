@@ -17,6 +17,6 @@
 
 **---**
 
-* [Maquetado](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Organizaci%C3%B3n)
+* [Maquetado](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Maquetado)
 * [Sensores y actuadores](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Sensores-y-actuadores)
 * [AWS](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Servicios-AWS)
