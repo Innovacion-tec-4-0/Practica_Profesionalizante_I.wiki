@@ -1,4 +1,4 @@
-## WIKI - Desarrollo Proyecto de Práctica Profesionalizante I !
+## WIKI - Desarrollo Proyecto de Práctica Profesionalizante I 
 
 ### Tecnicatura Superior en Innovación con Tecnologías 4.0 - ISPC (Cohorte 2023)
 
@@ -9,7 +9,6 @@
 ------------------------------------------------------------------------------------------------
  
  * Nombre del Docente: Alejandro Mainero
- * Cohorte: 2023
  * Integrantes (Nombre y apellido, Email, Usuario de GitHub):
 
 - Ferreyra, Santiago Nicolás Santiagoferreyra987@gmail.com | @Ferreyra-Santiago
