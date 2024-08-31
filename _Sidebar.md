@@ -9,7 +9,7 @@
 
 **Sprint 1**
 * [Entregable 1](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/blob/main/Sprint_1/sprint-1.pdf)
-* [Ceremonias de Scrum](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Ceremonias-de-Scrum)
+* [Ceremonias de Scrum](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Ceremonias-de-Scrum-Sprint-1)
 
 **Sprint 2**
 * [Entregable 2](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Ceremonias-de-Scrum-Sprint-2)
