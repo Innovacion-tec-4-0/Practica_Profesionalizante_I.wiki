@@ -4,8 +4,8 @@
 
 
 **Organización del equipo**
-* [Scum](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Organizaci%C3%B3n)
-* [Herramientas de trabajo]
+* [Plan de trabajo](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Organizaci%C3%B3n)
+* [Herramientas de organización](https://trello.com/b/f93EvaZE/practica-prof) 
 
 **Sobre el proyecto**
 
