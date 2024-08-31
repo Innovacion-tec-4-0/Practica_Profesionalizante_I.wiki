@@ -1,27 +1,10 @@
-### Definimos como Product Owner a : 
-
-* César L. Martins
-
-### Definimos como Scrum Master a : 
-
-* M.Victoria Urcola
-
-### El team está integrado por  : 
-* Ferreyra, Santiago N.
-* Pena, Romina
-* Trejo, Gastón 
-
----------------------------------------------------
-
-## Scrum Planning:
-
-   ### Sprint Backlog:
-Expectativas del sprint: Reunir el equipo completo, retomar el proyecto de sensorización de Museos y documentar el proceso según lo pedido en Sprint 0 del aula virtual.
-* Configuración de Github
-* Definir continuidad de proyecto 
-* Completar documentación
-* Plantear historias de usuario
-* Plantear tareas y responsabilidades
+### Definición de roles : 
+   
+       * Product Owner: Martins, César
+       * Scrum Master: Urcola, M. Victoria
+       * Scrum Team: Ferreyra, Santiago
+                     Peña, Romina
+                     Trejo, Gastón
 
 ---------------------------------------------------
 
