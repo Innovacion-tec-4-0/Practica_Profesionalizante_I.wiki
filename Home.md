@@ -21,13 +21,6 @@
 
 - Urcola, Ma. Victoria  - victoriaurcola@gmail.com | @MariaVictoria
 
-### Definición de roles : 
-   
-       * Product Owner: Martins, César
-       * Scrum Master: Urcola, M. Victoria
-       * Scrum Team: Ferreyra, Santiago
-                     Peña, Romina
-                     Trejo, Gastón
 
 ------------------------------------------------------------------------------------------------------
 ## Sistema de Monitoreo Ambiental IoT para la Preservación de Obras de Arte en Museos
