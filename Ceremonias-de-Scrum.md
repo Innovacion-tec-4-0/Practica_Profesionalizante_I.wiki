@@ -12,7 +12,7 @@
 * Trejo, Gastón 
 
 ---------------------------------------------------
----------------------------------------------------
+
 ## Scrum Planning:
 
    ### Sprint Backlog:
@@ -22,7 +22,9 @@ Expectativas del sprint: Reunir el equipo completo, retomar el proyecto de senso
 * Completar documentación
 * Plantear historias de usuario
 * Plantear tareas y responsabilidades
+
 ---------------------------------------------------
+
 ## Scrum Planning:
 
    ### Sprint Backlog:
