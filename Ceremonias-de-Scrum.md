@@ -11,12 +11,17 @@
 ## Scrum Planning:
 
    ### Sprint Backlog:
-Expectativas del sprint: Reunir el equipo completo, retomar el proyecto de sensorización de Museos y documentar el proceso según lo pedido en Sprint 0 del aula virtual.
-* Configuración de Github
-* Definir continuidad de proyecto 
-* Completar documentación
-* Plantear historias de usuario
-* Plantear tareas y responsabilidades
+* Objetivo del Sprint: 
+- Reunir al equipo completo para retomar el proyecto de sensorización de Museos, asegurar la correcta configuración de las herramientas, y documentar todo el proceso de acuerdo a los lineamientos establecidos en el Sprint 2 del aula virtual.
+
+* Definir la Continuidad del Proyecto:
+        - Revisar avances previos.
+        - Alinear objetivos actuales con el estado del proyecto.
+        - Establecer un cronograma preliminar.
+
+- Completar Documentación y Tareas:
+- Documentar requerimientos técnicos y funcionales.
+- Plantear y asignar historias de usuario y responsabilidades.
 
 ---------------------------------------------------
 
