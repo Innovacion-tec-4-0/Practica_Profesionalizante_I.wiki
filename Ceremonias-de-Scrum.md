@@ -76,10 +76,6 @@ Duración estimada de las dailies: 20-45 minutos
 - [Galería](https://www.canva.com/design/DAGPv1x4Uuc/IrBNOY6wP7qeEpDm6AU6TQ/view?utm_content=DAGPv1x4Uuc&utm_campaign=designshare&utm_medium=link&utm_source=editor)
 - Se actualiza el repositorio en GitHub.
 
---------------------------------------------------------------------------------------------------------
-
-### Sprint Review _03/09/2024_ : Revisión Final y Entrega
-- Se Revisa el trabajo completado durante el sprint 2 y nos aseguramos de que se cumplieron los objetivos establecidos.
 
 --------------------------------------------------------------------------------------------------------
 
@@ -99,3 +95,7 @@ Se confirma que un miembro, Romina Peña, ha decidido no seguir en el equipo.
 - Redistribuir las tareas del miembro que se retira, ajustar el cronograma si es necesario, y plantear estrategias para mejorar la integración y motivación del equipo restante.
 - Revisar el cronograma y el plan del proyecto para adaptarlo a la nueva configuración del equipo.
 - Discutir posibles ajustes en la carga de trabajo y en los plazos, en función de la reducción del equipo.
+
+--------------------------------------------------------------------------------------------------------
+
+### Sprint Review  
