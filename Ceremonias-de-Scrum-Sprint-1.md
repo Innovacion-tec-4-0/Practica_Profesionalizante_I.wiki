@@ -109,7 +109,10 @@ Duración estimada de las dailies: 20-45 minutos
 * Acciones a implementar: Definir acciones concretas para mejorar el próximo Sprint, como ajustar la comunicación, optimizar el uso de herramientas, o mejorar la gestión del tiempo.
 
 --------------------------------------------------------------------------------------------------------
-Sprint Review _30/08/2024_ :
+
+
+### Sprint Review _30/08/2024_ 
+
  Objetivo: Recibir los resultados del Sprint y retroalimentación del stakeholder (Alejandro Mainero).
 * Actividades:
 - Presentación del video y documento final del Sprint 1.
