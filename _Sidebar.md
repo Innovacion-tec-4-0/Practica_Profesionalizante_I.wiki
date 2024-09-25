@@ -15,13 +15,14 @@
 ----------------------------------------------------
 
 **Sprint 1**
-* [Ceremonias de Scrum](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Ceremonias-de-Scrum)
+* [Ceremonias de Scrum](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Ceremonias-de-Scrum%E2%80%90-Sprint-1)
 * [Sesión de Brainstorming](https://www.canva.com/design/DAGPRsmLWy0/iLLMRFZK2opasB_w09YQlg/edit)
 * [Entregable 2](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/tree/main/Sprint_2)
 * [Cuestionario de Relevamientos](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/blob/main/Sprint_2/CuestionarioparaRelevamientodeMuseos.pdf)
 * [Diagrama de Gantt](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/blob/main/Sprint_2/GANTT%20-Pentadevs%20Museo.xlsx)
 
 ----------------------------------------------------
+
 
 **Sprint 2**
 * [Ceremonias de Scrum](https://github.com/Innovacion-tec-4-0/Practica_Profesionalizante_I/wiki/Ceremonias-de-Scrum-Sprint-3)
