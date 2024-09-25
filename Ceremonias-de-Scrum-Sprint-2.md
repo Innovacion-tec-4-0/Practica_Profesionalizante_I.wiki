@@ -10,7 +10,7 @@
 
 ## Scrum Planning:
 
-   ### SSprint 3: Backlog
+   ### Sprint 2: Backlog
 ### Objetivo del Sprint:
 
 - Reunir al equipo completo para continuar con el proyecto de sensorización de Museos, asegurando la correcta configuración de las herramientas y documentando todo el proceso según los lineamientos establecidos en el aula virtual.
